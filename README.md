@@ -1,5 +1,9 @@
 <div align="center">
 
+<p align="center">
+  <img src="assets/logo.svg" alt="Google AI Overview for OpenCode" width="160">
+</p>
+
 # 🧠 Google AI Overview for OpenCode
 
 **Quota-free, API-key-free Google AI Overview — as a first-class provider inside OpenCode.**
