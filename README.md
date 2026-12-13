@@ -193,6 +193,9 @@ Planned work, tracked as checkboxes so they double as a roadmap:
 
 ## 📜 Version History
 
+### v1.0.2 — `9e5dc48` (2026-12-13)
+**style:** redesign logo with Google-style happy face and AI sparkle
+
 ### v1.0.1 — `c601205` (2026-12-13)
 **docs:** add To Do roadmap to README
 
