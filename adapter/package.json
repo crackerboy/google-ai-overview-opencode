@@ -1,0 +1,10 @@
+{
+  "name": "google-ai-overview-adapter",
+  "version": "1.0.0",
+  "description": "OpenAI-compatible local adapter for Google AI Overview (scraper backend proxy)",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

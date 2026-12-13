@@ -1,0 +1,32 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "google-ai-scraper": {
+      "name": "Google AI Scraper",
+      "env": ["GOOGLE_AI_SCRAPER_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:15600/v1"
+      },
+      "models": {
+        "google-ai-overview": {
+          "modelID": "google-ai-overview",
+          "name": "Google AI Overview",
+          "variants": [
+            { "id": "clean (default)", "settings": { "googleAiClean": true } },
+            { "id": "raw", "settings": { "googleAiClean": false } }
+          ]
+        }
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "google-ai-scraper": {
+        "type": "local",
+        "command": ["uvx", "google-ai-scraper"],
+        "enabled": true
+      }
+    }
+  }
+}
