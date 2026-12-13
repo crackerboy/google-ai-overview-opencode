@@ -191,6 +191,24 @@ Planned work, tracked as checkboxes so they double as a roadmap:
 
 ---
 
+## 📜 Version History
+
+### v1.0.1 — `c601205` (2026-12-13)
+**docs:** add To Do roadmap to README
+
+### v1.0.0 — `dab1034` (2026-12-13)
+**docs:** add logo to README header
+
+### v1.0.0 — `557942a` (2026-12-13)
+**feat:** Google AI Overview provider for OpenCode
+
+- OpenAI-compatible adapter (`adapter/server.js`) — zero dependencies, streaming + cleanup filter
+- Provider & MCP configuration template (`opencode-config.example.json`)
+- Windows (`install.bat`) and macOS/Linux (`install.sh`) installers
+- MIT license, logo, and full README
+
+---
+
 ## 📜 License
 
 MIT — see [LICENSE](LICENSE) for details.
