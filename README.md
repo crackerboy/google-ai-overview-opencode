@@ -167,6 +167,30 @@ google-ai-scraper-opencode/
 
 ---
 
+## 📋 To Do
+
+Planned work, tracked as checkboxes so they double as a roadmap:
+
+### Adapter
+- [ ] **Multi-language UI-noise cleanup** — extend the cleanup filter to French, German, Spanish and other Google UI locales (currently Turkish + English)
+- [ ] **Follow-up / thread support** — reuse the backend's `follow_up` capability so consecutive questions in one chat share a Google thread
+- [ ] **Configurable ports** — document and expose `GOOGLE_AI_ADAPTER_PORT` / `GOOGLE_AI_SCRAPER_URL` in the installer prompts
+- [ ] **Auto-start service** — ship an optional Windows Task / macOS LaunchAgent so the adapter survives reboots without a startup-folder shortcut
+- [ ] **Rate limiting & backoff** — add client-side throttling to stay well under Google's terms-of-service limits
+
+### OpenCode integration
+- [ ] **Install script** — merge the provider + MCP blocks into `opencode.json` automatically (with backup), instead of asking users to paste manually
+- [ ] **Variant tooltips** — once OpenCode's model picker supports per-variant descriptions upstream, wire the variant `settings` to show them
+- [ ] **Prebuilt release binaries** — publish a GitHub Actions workflow that builds a one-click installer for Windows / macOS / Linux
+
+### Docs & DX
+- [ ] **Screenshots** — add real usage screenshots (model picker, sample Q&A) to the README
+- [ ] **FAQ section** — cover CAPTCHAs, logged-out Google, region availability, and extension health checks
+- [ ] **Video demo** — short walkthrough of install → config → first query
+- [ ] **Contributing guide** — `CONTRIBUTING.md` with dev setup and test instructions
+
+---
+
 ## 📜 License
 
 MIT — see [LICENSE](LICENSE) for details.
