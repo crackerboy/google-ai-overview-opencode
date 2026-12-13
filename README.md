@@ -193,6 +193,9 @@ Planned work, tracked as checkboxes so they double as a roadmap:
 
 ## 📜 Version History
 
+### v1.0.3 — `a68e886` (2026-12-13)
+**style:** redesign logo to resemble Chrome browser icon
+
 ### v1.0.2 — `9e5dc48` (2026-12-13)
 **style:** redesign logo with Google-style happy face and AI sparkle
 
